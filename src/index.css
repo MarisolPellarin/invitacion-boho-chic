@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Great+Vibes&family=Josefin+Sans:wght@300;400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 30 25% 95%;
+    --foreground: 25 20% 15%;
+
+    --card: 33 30% 92%;
+    --card-foreground: 25 20% 15%;
+
+    --popover: 30 25% 95%;
+    --popover-foreground: 25 20% 15%;
+
+    --primary: 16 55% 48%;
+    --primary-foreground: 36 40% 96%;
+
+    --secondary: 82 25% 35%;
+    --secondary-foreground: 36 40% 96%;
+
+    --muted: 33 20% 88%;
+    --muted-foreground: 25 12% 45%;
+
+    --accent: 36 40% 82%;
+    --accent-foreground: 25 20% 15%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 30 20% 82%;
+    --input: 30 20% 82%;
+    --ring: 16 55% 48%;
+
+    --radius: 0.25rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+
+    /* Custom wedding tokens */
+    --terracotta: 16 55% 48%;
+    --olive: 82 25% 35%;
+    --sand: 36 40% 82%;
+    --cream: 36 40% 96%;
+    --warm-dark: 25 20% 15%;
+
+    --font-display: 'Great Vibes', cursive;
+    --font-heading: 'Cormorant Garamond', serif;
+    --font-body: 'Josefin Sans', sans-serif;
+  }
+
+  .dark {
+    --background: 25 20% 10%;
+    --foreground: 36 40% 96%;
+    --card: 25 20% 13%;
+    --card-foreground: 36 40% 96%;
+    --popover: 25 20% 10%;
+    --popover-foreground: 36 40% 96%;
+    --primary: 16 55% 55%;
+    --primary-foreground: 25 20% 10%;
+    --secondary: 82 25% 40%;
+    --secondary-foreground: 36 40% 96%;
+    --muted: 25 15% 20%;
+    --muted-foreground: 30 15% 60%;
+    --accent: 36 30% 25%;
+    --accent-foreground: 36 40% 96%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 25 15% 22%;
+    --input: 25 15% 22%;
+    --ring: 16 55% 55%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-heading);
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .font-heading {
+    font-family: var(--font-heading);
+  }
+  .font-body {
+    font-family: var(--font-body);
+  }
+}
